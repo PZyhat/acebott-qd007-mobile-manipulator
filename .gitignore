@@ -1,0 +1,41 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Arduino / embedded build outputs
+build/
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+*.lss
+*.sym
+*.eep
+
+# Logs
+*.log
+
+# Local secrets / private configuration
+secrets.h
+arduino_secrets.h
+private_config.h
+wifi_credentials.h
+
+# Temporary files
+*.tmp
+*.bak
+
+# Large local media files
+*.mp4
+*.mov
+*.avi
+
+# Keep documentation images, but avoid raw huge videos in Git
